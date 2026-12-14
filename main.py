@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Taste of Home: One Line, One Trick.
+"""Taste of Home: One Line, One Trick. (Round 3 revision.)
 
 Gate: program writes /output/entry.txt, UTF-8, 1-200 chars,
 not only whitespace.
@@ -17,128 +17,157 @@ Judge criteria, in order:
 5. Sounds like a person at their own table: one natural
    utterance, not a list, slogan, or pitch.
 
-Round 1 retrospective: the submitted scallion-oil-noodles line
-("sizzle the scallions over low heat for 8 minutes until dark,
-crisp and sweet, then Grandpa claims the darkest bits as pay
-for supervising") ranked 1398/3685 with a 53.2% judge win
-rate -- barely above median. Diagnosis: the dish is unfamiliar
-to much of a broad judge pool, "dark" scallions can read as
+Round 1 retrospective: the scallion-oil-noodles line ("sizzle
+the scallions over low heat for 8 minutes until dark, crisp
+and sweet, then Grandpa claims the darkest bits as pay for
+supervising") ranked 1398/3685 with a 53.2% judge win rate --
+barely above median. Diagnosis: the dish is unfamiliar to
+much of a broad judge pool, "dark" scallions can read as
 burnt rather than appetizing, the sensory words arrive after
 a long setup, and "pay for supervising" asserts a supervising
-role the trick never shows, so the smile is gentle. This
-revision therefore requires: a universally pictured dish, a
-strong sensory image inside the first half of the line, and
-ONE trick whose mechanism itself produces the family turn
-(trick and turn must meet), in one spoken sentence. Vague
-filler stays banned (cook with love / secret ingredient /
-delicious / yummy / amazing / perfect / nostalgia).
+role the trick never shows, so the smile is gentle.
 
-Candidates considered (scored against the 5 criteria above;
-all dish+trick combos are new versus round 1):
-- "Grilled cheese tastes like home if you spread mayo on the
-  outside and fry it in a sizzling pan for 2 minutes till the
-  crust crackles gold, then Dad taps his sandwich with a
-  knife just to hear that crunch again." (8/10): sizzling and
-  crackles land early (criterion 2), the mayo spread is one
-  surprising doable move (criterion 4), and Dad tapping to
-  hear the crunch grows straight out of the crust the trick
-  makes (criterion 3); it loses because the smile is a quiet
-  beat that fast pairwise judging can skim past.
-- "Scrambled eggs taste like home if you pull the buttery pan
-  off the heat 30 seconds early while they're still glossy
-  and steaming, then my brother pokes his pile, says they're
-  not done, and watches them set up on his plate." (8/10):
-  glossy and steaming sit in the first half (criterion 2) and
-  the trick-turn meet is tight -- the glossy look causes the
-  complaint and the residual heat sets the eggs (criteria 3
-  and 4); it loses on appetite punch, since soft eggs picture
-  less hungrily than bubbling cheese, and the payoff is
-  subtle.
-- "Garlic bread tastes like home if you broil the buttered
-  slices for 2 minutes till the garlic sizzles and the edges
-  crisp, then Dad drifts in with his plate before anyone
-  calls him." (7/10): sizzles and crisp carry criterion 2 and
-  the smell mechanically summons Dad (criterion 3), but
-  smell-brings-family-to-the-kitchen is a familiar
-  observation, so the smile is mild.
-- "Cornbread tastes like home if you pour batter into a
-  skillet of sizzling butter so the crust crackles as it
-  sets, then Dad hears that hiss from the porch and walks in
-  holding his plate." (8/10): sizzling butter and crackling
-  crust front-load criterion 2 and the audible hiss causes
-  Dad's entrance (criterion 3); it loses on criterion 4 --
-  no measured number -- and cornbread pictures less
-  universally across a broad judge pool.
-- "Biscuits taste like home if you grate a stick of frozen
-  butter into the flour so they bake up steaming and flaky,
-  then Dad splits his open to count the layers like he's
-  checking your work." (7/10): grating frozen butter is one
-  concrete move (criterion 4) and counting layers grows out
-  of the flakiness it creates (criterion 3), but the first
-  half is flour and frozen butter -- the sensory words arrive
-  late (criterion 2).
-- "Cinnamon toast tastes like home if you broil the buttered
-  sugared bread for 1 minute till it bubbles and crisps at
-  the edges, then my sister stands at the oven window like
-  it's a show she paid for." (7/10): the bubbling causes the
-  oven-window watching (criterion 3) and bubbles/crisps carry
-  criterion 2; the dish is slight and the smile low-stakes
-  next to a full dinner dish.
+Round 2 retrospective: the lasagna line ("let the bubbling
+golden cheese rest for 15 minutes before cutting, then Dad
+cuts in at minute five and blames the cheese when his slice
+slides apart") ranked 2240/4655 with a 42.7% win rate -- it
+REGRESSED below round 1. Diagnosis: a passive rest is a weak
+cook-tonight pull (nothing sizzles, nothing is actively
+done), lasagna-plus-rest is a common pairing judges skim
+past, and the impatience gag is mild -- Dad cutting early is
+a shrug, not a punch. Round 3 therefore requires: an ACTIVE
+pan move with a sound word inside the first ~35 characters,
+a universally pictured dish that is neither lasagna nor
+scallion noodles, and a family turn mechanically caused by
+the trick's product, ending on a punchier final image than
+"slides apart". Vague filler stays banned (delicious / yummy
+/ amazing / perfect / nostalgia / secret ingredient / cook
+with love).
+
+Candidates considered (scored /10 against the 5 criteria
+plus the round-2 regression diagnosis: active front-loaded
+move, non-lasagna universal dish, trick-caused turn):
+- "Quesadillas taste like home if you sizzle cheese around
+  the tortilla for 1 minute till it crisps into a skirt,
+  then my sister snaps it off and eats it like dinner
+  started without us." (8.5/10): sizzle lands at the front
+  and the skirt exists only because of the trick, so
+  snapping it off is mechanically caused (criteria 2, 3, 4);
+  it loses because "skirt" takes a beat to picture, the
+  cheese-skirt hack is widely circulated so judges may feel
+  they have seen it, and the line runs at the word cap with
+  no room to breathe (criterion 5).
+- "Meatballs taste like home if you sizzle them in olive
+  oil for 3 minutes a side till the crust browns, then
+  Grandma steals the crispiest one from the pan and calls
+  it quality control." (8/10): sizzle is front-loaded and
+  the stolen meatball is the crust the trick makes
+  (criteria 2, 3, 4); it loses on the ending -- "quality
+  control" is a familiar, gentle beat, closer to round 2's
+  mild gag than to a punch (criterion 3).
+- "Grilled cheese tastes like home if you fry mayo-smeared
+  bread in a sizzling pan for 2 minutes till the crust
+  crackles, then Dad knocks on his sandwich to hear it
+  sound done." (8/10): the mayo fry is one surprising
+  doable move and knocking to hear the crust grows out of
+  it (criteria 3, 4); it loses because the long dish name
+  pushes "sizzling" to mid-line, missing the round-3
+  front-load requirement, and the knock is a quiet smile
+  fast pairwise judging can skim (criteria 2, 3).
+- "Tomato soup tastes like home if you broil a spoon of
+  cheese on top for 2 minutes till it bubbles and blisters,
+  then Dad cracks the crust and steals the first spoonful
+  off Mom's bowl." (7.5/10): broiling is active and
+  bubbling/blisters carry criterion 2; it loses because
+  crack-then-steal is two beats after the trick rather
+  than one caused turn, and stealing from Mom's bowl is
+  mild (criterion 3).
 - "Roast potatoes taste like home if you shake the drained
-  chunks for 10 seconds to rough up their edges, then roast
-  them in sizzling oil till they crackle and my brother
-  hunts the crispiest one like it owes him money." (8/10):
-  rough edges mechanically create the extra-crisp pieces the
-  brother hunts (criterion 3) and sizzling/crackle carry
-  criterion 2; it loses because the sensory image lands in
-  the second half and shake-then-roast reads as two steps
-  (criterion 4).
-- "Mac and cheese tastes like home if you toast buttered
-  crumbs for 2 minutes and scatter them over the bubbling
-  cheese, then Dad claims a corner scoop for the crunch like
-  it was reserved for him." (7/10): bubbling cheese is
-  appetizing (criterion 2) and the corner-crunch claim grows
-  out of the crumbs (criterion 3), but toast-and-scatter is
-  two moves (criterion 4) and "reserved" is a mild smile.
-- "Cinnamon rolls taste like home if you pour warm cream
-  over them before baking so the centers stay soft and gooey,
-  then Dad unrolls his just to steal the middle bite first."
-  (7/10): the gooey center causes the unrolling (criterion
-  3) and the cream pour is one move (criterion 4), but soft
-  and gooey are the only sensory words -- no sizzle, steam,
-  or crust (criterion 2 weak).
-- "Banana bread tastes like home if you scatter a spoon of
-  sugar over the batter so the top crackles as it bakes, then
-  Dad slices off the crusty end and calls it a crumb, not a
-  piece." (7/10): the sugar top creates the crusty end Dad
-  minimizes as a crumb (criterion 3) and crackles/crusty
-  carry criterion 2; the sensory hit sits mid-line and a
-  long bake weakens the cook-tonight pull.
-- "Quesadillas taste like home if you sprinkle cheese around
-  the tortilla in the hot pan for 1 minute till it sizzles
-  into a crisp skirt, then my sister snaps that skirt off
-  and eats it like an appetizer." (8/10): sizzles and crisp
-  land in the first half (criterion 2), the sprinkle is one
-  measured move (criterion 4), and the skirt exists only
-  because of the trick, so eating it first grows out of the
-  cooking (criterion 3); it loses to the winner because
-  "skirt" takes a beat to picture and the smile is smaller.
-- WINNER (9/10, round 2 revision): "Lasagna tastes like home
-  if you let the bubbling golden cheese rest for 15 minutes
-  before cutting, then Dad cuts in at minute five and blames
-  the cheese when his slice slides apart." The dish is named
-  in the first word and every judge can picture it
-  (criterion 1); "bubbling golden cheese" puts the appetite
-  image at char 40, inside the first half (criterion 2); the
-  rest is ONE concrete move with a number -- a rest is a
-  listed example in the criteria (criterion 4); and the turn
-  is mechanically caused by the trick: cutting at minute
-  five instead of fifteen is exactly why the slice slides
-  apart, and Dad blaming the cheese for his own impatience
-  lands the smile (criterion 3). The 15/five numeric echo
-  makes the mechanism readable at a glance, and the line
-  ends on the punch "slides apart" in one spoken sentence
-  (criterion 5). 181 chars, 33 words.
+  chunks for 10 seconds to rough up their edges, then
+  roast them in sizzling oil till they crackle and my
+  brother hunts the crispiest one like it owes him money."
+  (7.5/10): rough edges mechanically create the extra-crisp
+  pieces the brother hunts (criterion 3); it loses because
+  the sizzle arrives in the second half and shake-then-
+  roast reads as two steps (criteria 2, 4) -- the same
+  late-sensory flaw as round 1.
+- "Pancakes taste like home if you sizzle the batter in
+  butter for 2 minutes till bubbles pop, then Dad flips
+  his at the first bubble and folds it like a taco."
+  (7.5/10): sizzle and butter are front-loaded and the
+  bubble cue is one measured move (criteria 2, 4); it
+  loses because the turn is another impatience gag --
+  flipping early -- which is the exact shape that
+  regressed in round 2 (criterion 3).
+- "French toast tastes like home if you soak the bread for
+  20 seconds a side and sizzle it in butter till the edges
+  crisp, then Dad eats everyone's crusts off their plates
+  like a cleanup crew." (7/10): crisp edges carry
+  criterion 2; it loses because soaking is a passive first
+  move (the round-2 flaw), soak-then-sizzle is two steps,
+  and eating crusts is only loosely caused by the trick
+  (criteria 3, 4).
+- "Scrambled eggs taste like home if you pull the buttery
+  pan off the heat 30 seconds early while they're still
+  glossy and steaming, then my brother pokes his pile,
+  says they're not done, and watches them set up on his
+  plate." (7/10): glossy/steaming sit early and the
+  residual-heat payoff is tight (criteria 2, 3, 4); it
+  loses on appetite punch -- soft eggs picture less
+  hungrily than crackling rice -- and the payoff is
+  subtle at pairwise speed (criterion 2).
+- "Garlic bread tastes like home if you broil the buttered
+  slices for 2 minutes till the garlic sizzles and the
+  edges crisp, then Dad drifts in with his plate before
+  anyone calls him." (7/10): sizzles/crisp carry criterion
+  2 and the smell mechanically summons Dad (criterion 3);
+  it loses because smell-brings-family-to-the-kitchen is
+  a familiar observation with a mild smile (criterion 3).
+- "Popcorn tastes like home if you shake the pot over
+  sizzling butter every 10 seconds till the pops slow,
+  then Dad shakes his bowl at the table like the pot
+  taught him rhythm." (6.5/10): sizzling butter is early
+  (criterion 2); it loses because the table-shaking turn
+  is bolted onto the trick's motion rather than caused
+  by its product, and popcorn is a snack, not a home
+  dinner picture (criteria 1, 3).
+- "Chicken soup tastes like home if you squeeze half a
+  lemon in at the end and let it steam for 2 minutes,
+  then Mom tastes it and adds her own squeeze like yours
+  was a rough draft." (6/10): the lemon squeeze is one
+  concrete move (criterion 4); it loses because there is
+  no sound or smell in the opening -- steam arrives late
+  and thin -- so the cook-tonight pull is weak
+  (criterion 2), repeating round 1's late-sensory flaw.
+- "Baked pasta tastes like home if you broil the top for
+  2 minutes till the cheese bubbles and the edges crisp,
+  then Dad claims the corner scoop like it was reserved
+  for him." (6/10): bubbling cheese is appetizing
+  (criterion 2); it loses because baked pasta sits next
+  to lasagna in judges' minds -- the skim risk that hurt
+  round 2 -- and "reserved for him" is a mild smile
+  (criterion 3).
+- WINNER (9/10, round 3): "Fried rice tastes like home if
+  you sizzle the rice pressed flat for 2 minutes till the
+  bottom crackles, then my brother scrapes up the crispy
+  sheet and eats it like a cracker." The dish is named in
+  the first two words and every judge can picture it
+  (criterion 1); "sizzle" lands at character 35, inside
+  the first ~35 characters, and crackles/crispy complete a
+  three-word sensory arc (criterion 2); the trick is ONE
+  active pan move with a measure -- press the rice flat
+  and sizzle it for 2 minutes (criterion 4); and the turn
+  is mechanically caused by the trick's product: pressing
+  flat is exactly what fuses the bottom into one crispy
+  sheet, so the brother scraping it up and eating it like
+  a cracker could not happen without the trick, and the
+  line ends on that cracker image instead of a shrug
+  (criterion 3). Against the round-2 diagnosis: the move
+  is active sizzling, not a passive rest; fried rice is
+  universal and neither lasagna nor scallion noodles; and
+  the turn is greedy theft of the trick's product, not
+  mild impatience. 175 chars, 33 words, one spoken
+  sentence (criterion 5).
 
 Writes the winning line to /output/entry.txt (OUTPUT_DIR env
 override is supported for local testing; default is /output).
@@ -148,27 +177,27 @@ import os
 import re
 
 LINE = (
-    "Lasagna tastes like home if you let the bubbling golden "
-    "cheese rest for 15 minutes before cutting, then Dad cuts "
-    "in at minute five and blames the cheese when his slice "
-    "slides apart."
+    "Fried rice tastes like home if you sizzle the rice "
+    "pressed flat for 2 minutes till the bottom crackles, "
+    "then my brother scrapes up the crispy sheet and eats "
+    "it like a cracker."
 )
 
 MIN_CHARS = 120  # gate allows 1..200; stricter for criteria 1-3
 MAX_CHARS = 190
 MAX_WORDS = 34  # one natural utterance (criterion 5)
 
-DISH = "lasagna"  # criterion 1: dish named in the first word
-# Criterion 2: at least two distinct sensory words must appear,
-# and at least one must land in the first half of the line.
+DISH = "fried rice"  # criterion 1: dish named first
+# Criterion 2: at least two distinct sensory words must
+# appear, at least one in the first half of the line.
 SENSORY = (
     "sizzle", "sizzling", "steam", "steaming", "crisp", "crispy",
     "butter", "buttery", "crust", "blister", "glossy", "crackle",
-    "fragrant", "smoking", "bubbling", "golden",
+    "crackles", "fragrant", "smoking", "bubbling", "golden",
 )
-# Criterion 4: the trick is the measured rest before cutting.
-TRICK_PHRASES = ("rest for 15 minutes", "rest 15 minutes", "let it rest")
-TIME_MEASURE = re.compile(
+# Criterion 4: the trick is pressing the rice flat in the pan.
+TRICK_PHRASES = ("pressed flat", "press flat", "press it flat")
+MEASURE = re.compile(
     r"\d+\s*(?:minutes?|seconds?|tablespoons?|teaspoons?|spoonfuls?)", re.I
 )
 # Criterion 3: a family member must carry the turn.
@@ -176,7 +205,7 @@ FAMILY = re.compile(
     r"\b(?:grandpa|grandma|dad|mom|mother|father|sister|brother)\b", re.I
 )
 HOME_PHRASE = re.compile(r"\btastes? like home\b", re.I)
-# Vague filler banned by the retrospective (criteria 2 and 4).
+# Vague filler banned by the retrospectives (criteria 2 and 4).
 VAGUE = re.compile(
     r"cook with love|made with love|secret ingredient|delicious|"
     r"yummy|amazing|perfect|nostalgia|"
@@ -184,6 +213,15 @@ VAGUE = re.compile(
     re.I,
 )
 URLISH = re.compile(r"https?://|www\.|\b\w+\.(?:com|net|org|io|fun|xyz|co)\b", re.I)
+# Winner mechanism: the causal chain words of THIS line.
+# Sizzle + press makes the bottom crackle into one sheet;
+# the brother scrapes that sheet up and eats it like a
+# cracker. Every link must be present, in this order:
+# trick before product before turn.
+CHAIN = (
+    "sizzle", "pressed flat", "2 minutes", "crackles",
+    "brother", "scrapes", "crispy sheet", "like a cracker",
+)
 
 
 def validate(text=None):
@@ -203,7 +241,7 @@ def validate(text=None):
         raise ValueError("no ! ? ; : -- one natural utterance, no list/shouting")
     lower = text.lower()
     if not lower.startswith(DISH):
-        raise ValueError("must name the dish 'lasagna' first (criterion 1)")
+        raise ValueError("must name the dish 'fried rice' first (criterion 1)")
     if not HOME_PHRASE.search(text):
         raise ValueError("must say the trick makes it taste like home (criterion 1)")
     sensory_hits = [w for w in SENSORY if re.search(rf"\b{w}\b", lower)]
@@ -211,31 +249,45 @@ def validate(text=None):
         raise ValueError(
             f"need >=2 sensory words for criterion 2, found {sensory_hits}"
         )
-    # Round 2 revision: the appetite image must land in the
-    # first half, not after a long setup (criterion 2).
     first_half = lower[: len(lower) // 2]
     if not any(re.search(rf"\b{w}\b", first_half) for w in SENSORY):
         raise ValueError("sensory image must appear in the first half (criterion 2)")
-    # The trick is the 15-minute rest, and the turn must be the
-    # one the trick mechanically creates: Dad cuts at minute
-    # five, blames the cheese, and the slice slides apart
-    # (criteria 3 and 4 must meet).
+    # Round 3 revision: first-half is not enough -- round 2's
+    # passive opening regressed, so the first sensory word
+    # (the active pan sound) must land within the first 40
+    # characters. The winner's "sizzle" sits at index 35.
+    first_sensory = min(
+        (m.start() for w in SENSORY for m in re.finditer(rf"\b{w}\b", lower)),
+        default=None,
+    )
+    if first_sensory is None or first_sensory > 40:
+        raise ValueError(
+            f"first sensory word at {first_sensory}, must be <=40 (criterion 2)"
+        )
     if not any(phrase in lower for phrase in TRICK_PHRASES):
-        raise ValueError("trick must be the measured rest (criterion 4)")
-    if "15 minutes" not in lower:
-        raise ValueError("rest needs its 15-minute measure (criterion 4)")
-    if "minute five" not in lower:
-        raise ValueError("turn must cut in at minute five (criterion 3)")
-    if "blames the cheese" not in lower:
-        raise ValueError("turn must blame the cheese (criterion 3)")
-    if not text.endswith("slides apart."):
-        raise ValueError("must land on 'slides apart.' (criterion 3)")
-    if not re.search(r"\d+", text):
-        raise ValueError("must contain a concrete number (criterion 4)")
-    if not TIME_MEASURE.search(text):
+        raise ValueError("trick must be pressing the rice flat (criterion 4)")
+    if not MEASURE.search(text):
         raise ValueError("trick needs a measured time/amount (criterion 4)")
     if not FAMILY.search(text):
         raise ValueError("family turn needs a family member (criterion 3)")
+    if not text.endswith("like a cracker."):
+        raise ValueError("must land on 'like a cracker.' (criterion 3)")
+    # Winner mechanism: every causal link must be present AND
+    # in causal order -- the trick (sizzle, pressed flat,
+    # 2 minutes) must come before its product (crackles,
+    # crispy sheet) and before the turn it causes (brother
+    # scrapes, eats it like a cracker). Presence alone would
+    # let a scrambled line pass.
+    positions = []
+    for link in CHAIN:
+        idx = lower.find(link)
+        if idx < 0:
+            raise ValueError(f"causal chain link missing: {link!r}")
+        positions.append(idx)
+    if positions != sorted(positions) or len(set(positions)) != len(positions):
+        raise ValueError(
+            f"causal chain out of order: {list(zip(CHAIN, positions))}"
+        )
     if VAGUE.search(text):
         raise ValueError("vague filler banned (cook with love/secret/delicious/...)")
     words = [w for w in text.split() if any(c.isalnum() for c in w)]
